@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+.venv/
+venv/
+
+# Secrets
+.streamlit/secrets.toml
+.env
+
+# Database
+*.db
+
+# VS Code
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Model Cache
+*.joblib
+*.pkl
+
+# Streamlit cache
+.streamlit/cache/
